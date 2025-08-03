@@ -1,0 +1,20 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VSCode settings
+.vscode/
+
+# Environment files
+env/
+.env
+
+# macOS system files (if on Mac)
+.DS_Store
+
+# Data files (optional: if you don't want to track example JSON files)
+*.json
+
+# Python virtual environment (in case one is created later)
+venv/
